@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Lucas Pearson 👋
 
-<!--
-**lpears0n/lpears0n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Clemson University focused on **infrastructure engineering** and **cloud systems**.
 
-Here are some ideas to get you started:
+## 🛠️ What I'm Working On
+- Building production infrastructure on self-managed Proxmox servers
+- Learning DevOps practices and infrastructure-as-code
+- Exploring data engineering and cloud architecture
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tech Stack
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=openjdk&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Proxmox](https://img.shields.io/badge/-Proxmox-E57000?style=flat&logo=proxmox&logoColor=white)
+
+## 🏆 Achievements
+- 🥇 1st Place - SkillsUSA Computer Programming (State, 2023 & 2024)
+- 🥇 1st Place - TSA Virtual Reality Visualization (2024)
+- 🏅 13th/100 - SkillsUSA Computer Programming Nationals (2023)
+
+## 🌐 Find Me Online
+- 💼 [Portfolio](https://lpearson.dev)
+- 💻 [LinkedIn](https://linkedin.com/in/lpears0n)
+- 📧 hello@lpearson.dev
+
+---
+
+💡 Currently deploying my portfolio on dedicated infrastructure with Proxmox VE, Docker, and automated CI/CD.
