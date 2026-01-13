@@ -26,4 +26,4 @@ Computer Science student at Clemson University focused on **infrastructure engin
 
 ---
 
-💡 Currently deploying my portfolio on dedicated infrastructure with Proxmox VE, Docker, and automated CI/CD.
+💡 Currently working on a central-hub for my infrastructure to show system metrics and public facing services in a security-forward way. 
